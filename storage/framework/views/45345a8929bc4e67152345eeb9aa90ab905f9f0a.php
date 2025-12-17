@@ -1,0 +1,1 @@
+Hola mundo<?php /**PATH C:\xampp\htdocs\001backDuna\000backDuna\resources\views/reabastecimiento/hola.blade.php ENDPATH**/ ?>
